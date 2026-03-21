@@ -3,8 +3,8 @@ const router = express.Router();
 
 const {
     registrarUsuario,
-    loginUsuario
-} = require('../controllers/authController');
+    loginUsuario,
+} = require('../controllers/tareasControllers');
 
 // Ruta de registro
 router.post('/register', registrarUsuario);

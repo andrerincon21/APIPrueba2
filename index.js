@@ -1,21 +1,19 @@
-// Importar express
 const express = require('express');
+console.log("Servidor iniciando...");
 
-// Crear aplicación
 const app = express();
-
-// Importar rutas
-const authRoutes = require('./routes/authRoutes');
 
 app.use(express.json());
 
-// Usar rutas
-app.use('/api/auth', authRoutes);
+// Importar rutas
+const tareasroutes = require('./routes/tareas');
+
+// Usar rutas de autenticación
+app.use('/api/auth', tareasroutes);
 
 // Puerto
 const PORT = process.env.PORT || 3000;
 
-// Iniciar servidor
 app.listen(PORT, () => {
     console.log(`Servidor corriendo en http://localhost:${PORT}`);
 });

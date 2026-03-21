@@ -47,7 +47,12 @@ const loginUsuario = (req, res) => {
     res.json({ mensaje: 'Autenticación satisfactoria' });
 };
 
+// ALMACENAR USUARIOS
+const obtenerUsuarios = (req, res) => {
+    res.json(usuarios);
+};
+
 module.exports = {
     registrarUsuario,
-    loginUsuario
+    loginUsuario,
 };
